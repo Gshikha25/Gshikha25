@@ -14,7 +14,7 @@ I hold a **Bachelor's degree in Computer Science and Engineering** and have arou
 - **Systems:** Linux / Unix
 - **Tools:** Git, GitHub, Jupyter Notebook
 
-## 🚀 Featured Projects
+## 📂 Featured Projects
 
 ### 💳 Credit Card Fraud Detection
 
@@ -36,7 +36,10 @@ Data-analysis project exploring restaurant demand, cuisine popularity, customer 
 - Robotics & ROS2
 - Data Analytics
 - Software Engineering
+- 
 
 ## 📫 Connect
 
-- LinkedIn: **www.linkedin.com/in/shikha-gupta-3204b117a**
+- 💼 LinkedIn: **[linkedin.com/in/shikha-gupta-3204b117a](https://www.linkedin.com/in/shikha-gupta-3204b117a)**
+- 🐙 GitHub: **[github.com/Gshikha25](https://github.com/Gshikha25)**
+  
